@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;background-color:#0e1320;color:#dee2f5;}body{overscroll-behavior:none;-webkit-tap-highlight-color:transparent;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "surface": "#0e1320", "on-secondary-fixed": "#2a1700", "on-error-container": "#ffdad6", "primary-container": "#a078ff", "tertiary-container": "#f751a1", "surface-container-lowest": "#090e1b", "surface-bright": "#343947", "on-surface-variant": "#cbc3d7", "outline": "#958ea0", "on-error": "#690005", "secondary": "#ffb95f", "tertiary-fixed-dim": "#ffb0cd", "on-tertiary-fixed-variant": "#8c0053", "primary-fixed-dim": "#d0bcff", "secondary-container": "#ee9800", "primary-fixed": "#e9ddff", "on-tertiary": "#640039", "surface-container-highest": "#303443", "tertiary-fixed": "#ffd9e4", "on-primary-container": "#340080", "inverse-surface": "#dee2f5", "on-primary-fixed": "#23005c", "tertiary": "#ffb0cd", "error": "#ffb4ab", "on-tertiary-fixed": "#3e0022", "on-secondary-fixed-variant": "#653e00", "on-secondary": "#472a00", "surface-variant": "#303443", "on-surface": "#dee2f5", "on-background": "#dee2f5", "primary": "#d0bcff", "error-container": "#93000a", "secondary-fixed-dim": "#ffb95f", "outline-variant": "#494454", "on-primary-fixed-variant": "#5516be", "on-primary": "#3c0091", "inverse-primary": "#6d3bd7", "inverse-on-surface": "#2b303e", "on-tertiary-container": "#570032", "on-secondary-container": "#5b3800", "surface-tint": "#d0bcff", "surface-dim": "#0e1320", "surface-container-high": "#252a38", "background": "#0e1320", "surface-container": "#1a1f2d", "secondary-fixed": "#ffddb8", "surface-container-low": "#161b29" }, "borderRadius": { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" }, "spacing": { "space-md": "1rem", "margin": "1rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "gutter-desktop": "1.25rem", "margin-desktop": "2rem", "space-xs": "0.25rem", "space-lg": "1.5rem", "gutter": "0.75rem" }, "fontFamily": { "headline-lg": ["Space Grotesk"], "label-md": ["JetBrains Mono"], "headline-lg-mobile": ["Space Grotesk"], "body-sm": ["Inter"], "headline-xl": ["Space Grotesk"], "label-lg": ["JetBrains Mono"], "headline-xl-mobile": ["Space Grotesk"], "label-sm": ["JetBrains Mono"], "headline-sm": ["Space Grotesk"], "body-md": ["Inter"], "headline-md": ["Space Grotesk"], "body-lg": ["Inter"] }, "fontSize": { "headline-lg": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "600"}], "label-md": ["11px", {"lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "500"}], "headline-lg-mobile": ["24px", {"lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "body-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.01em", "fontWeight": "400"}], "headline-xl": ["40px", {"lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "700"}], "label-lg": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500"}], "headline-xl-mobile": ["30px", {"lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700"}], "label-sm": ["10px", {"lineHeight": "12px", "letterSpacing": "0.06em", "fontWeight": "600"}], "headline-sm": ["16px", {"lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "600"}], "body-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400"}], "headline-md": ["20px", {"lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "600"}], "body-lg": ["16px", {"lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "400"}] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface text-on-surface font-body-md flex flex-col min-h-screen"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(0,0,0,0.6)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-xs"><div class="flex items-center gap-space-xs min-w-0"><img alt="KathaMotion AI Emblem" class="h-8 w-auto object-contain shrink-0" src="https://lh3.googleusercontent.com/aida/ALJJyrBlvBCgxPAu5gCpC6H3fLatV5uz4u8tqjtRrq86YNf-wU97a0m-KUgyb85yBPjPk0pkI40AwKUhRz6YsnL-S4iw108gDsb2X9tQNcMN94xvp1ukyqVeHOx9DIDXclwaa492cIQ3qe8dWaATzZqi1x-TTmF5999X9rKpPf-zYG7ftM2kaxj4zQunlhH1cdxjWtjrm-jsucLWYLeDULREZgV_Mzqfoscyk_5l49p9G6lswQ"/><div class="flex flex-col min-w-0"><span class="font-headline-sm text-headline-sm text-on-surface font-bold tracking-tight truncate">KathaMotion AI</span><span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider truncate">Studio</span></div></div><div class="flex items-center gap-space-xs shrink-0"><button class="h-[30px] px-space-xs flex items-center gap-1 rounded-full bg-surface-container-high/80 text-on-surface-variant hover:text-on-surface text-label-sm font-label-sm" type="button"><span class="text-[12px]">🇳🇵/🇮🇳/🇺🇸</span><span class="material-symbols-outlined text-[14px]">expand_more</span></button><div class="h-[30px] px-space-xs flex items-center gap-1.5 rounded-full bg-secondary/15 text-secondary shadow-[0_0_12px_rgba(245,158,11,0.2)]"><span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span><span class="font-label-sm text-label-sm font-semibold tabular-nums">50 Cr</span></div><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full pt-16 pb-28 bg-surface min-h-screen"><div class="flex flex-col w-full px-margin space-y-space-md">
+<!-- Cinematic Studio Atmosphere Intro -->
+<div class="flex flex-col space-y-space-xs mt-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="w-2 h-2 rounded-full bg-secondary shadow-[0_0_10px_rgba(245,158,11,0.8)] animate-ping"></span>
+<span class="font-label-sm text-label-sm text-secondary tracking-widest uppercase font-semibold">Director Core v4.2</span>
+</div>
+<div class="flex items-center gap-1.5 px-space-xs py-0.5 rounded-full bg-surface-container-high text-primary font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[13px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span>Neural Frame Engine</span>
+</div>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile font-bold tracking-tight text-on-surface">
+      Create Story. Make Video.
+    </h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+      Turn ancient folklore, mythologies, and cinematic scripts into vivid video scenes within seconds.
+    </p>
+</div>
+<!-- Hero Quick Mode Selector Tabs -->
+<div class="w-full overflow-x-auto pb-1 -mx-margin px-margin no-scrollbar">
+<div class="flex items-center gap-space-xs min-w-max" id="modeSelector">
+<button class="mode-tab h-10 px-space-md rounded-full bg-primary text-on-primary font-label-md text-label-md shadow-[0_0_18px_rgba(160,120,255,0.4)] flex items-center gap-1.5 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">description</span>
+<span>Script to Video</span>
+</button>
+<button class="mode-tab h-10 px-space-md rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md flex items-center gap-1.5 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">edit_note</span>
+<span>Text to Video</span>
+</button>
+<button class="mode-tab h-10 px-space-md rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md flex items-center gap-1.5 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">photo_library</span>
+<span>Image to Video</span>
+</button>
+<button class="mode-tab h-10 px-space-md rounded-full bg-surface-container-high text-on-surface-variant hover:text-on-surface font-label-md text-label-md flex items-center gap-1.5 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">auto_stories</span>
+<span>Story to Video</span>
+</button>
+</div>
+</div>
+<!-- Workflow Categories Section -->
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md uppercase tracking-wider text-on-surface-variant font-semibold">Visual Aesthetics &amp; Genres</span>
+<span class="font-label-sm text-label-sm text-primary">5 Presets</span>
+</div>
+<div class="flex overflow-x-auto gap-space-sm -mx-margin px-margin pb-1 no-scrollbar" id="categoryPresets">
+<!-- 1. Vedic & Mythological -->
+<div class="category-card relative flex-shrink-0 w-36 h-48 rounded-lg overflow-hidden bg-surface-container-high shadow-lg flex flex-col justify-end p-space-sm transition-transform active:scale-95 group" role="button" tabindex="0">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Cinematic digital painting of an ancient Vedic god standing on high snow-capped Himalayan peaks, electric glowing trishul spear, ethereal cosmic auroras swirling in deep violet and warm amber hues, photorealistic volumetric lighting, ultra-detailed matte painting 8k." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA41E3E2ncwNI40q9PsyHLejqFRASfsYvVKKux-lAN33SZebr8wvWiuGYFyuZ1sAhobn14FEAWNNZq9tu2QBiCAxT-GBj2T7FYjGvAB-O4vvlD3hzxXzpf7bDMRi-HrjX7wD3Fnpw57XBSvEVH7ZAN2-EHtFbI4OEm9sQ4Mh_D2VvtzigCuhA8duh8zcbie8v4JfL3vhJ6QqtbW2MyLfq2n8e_QbcBoxXfNwGdbzx-R"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col space-y-0.5">
+<div class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-secondary-container/90 text-on-secondary-container font-label-sm text-[9px] w-fit">
+<span>✨ Popular</span>
+</div>
+<span class="font-headline-sm text-[13px] leading-tight text-on-surface font-bold">Mythological &amp; Vedic</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">Nepali / Hindu Lore</span>
+</div>
+</div>
+<!-- 2. Realistic Cinematic -->
+<div class="category-card relative flex-shrink-0 w-36 h-48 rounded-lg overflow-hidden bg-surface-container-high shadow-lg flex flex-col justify-end p-space-sm transition-transform active:scale-95 group" role="button" tabindex="0">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Moody cinematic 35mm film still of a weathered Himalayan Sherpa navigator in traditional woolen gear gazing into a mystical glowing mountain mist, dramatic golden hour side lighting, anamorphic lens flare, deep obsidian shadows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcnebpDVNT3kXb3cruz5k4wlFOUxE1XKBdJZgkWwv3c-aPc0zyfXEmFKEkQgHXlVcv6_YJqD_tptKp_F7ooixqqb1c9hHvxBP7ucHgNAWA7dtnxUsq6fD1Oe8kcNrhB5DePxyBop_oxdoW0gl1TQIG77RE0N4l4fIIDZ-d0Cn9kkW5vOj6zwnKJIy6O8fhp2qCcmHO6dZ-b57nAoLq5BSmpR-ZCZydZFKMKbO0-eps"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col space-y-0.5">
+<div class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-primary-container/80 text-on-primary-container font-label-sm text-[9px] w-fit">
+<span>Film 8K</span>
+</div>
+<span class="font-headline-sm text-[13px] leading-tight text-on-surface font-bold">Realistic Cinematic</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">Anamorphic Studio</span>
+</div>
+</div>
+<!-- 3. 3D Cartoon Video -->
+<div class="category-card relative flex-shrink-0 w-36 h-48 rounded-lg overflow-hidden bg-surface-container-high shadow-lg flex flex-col justify-end p-space-sm transition-transform active:scale-95 group" role="button" tabindex="0">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Charming stylized 3D animated character of an adventurous young Yeti child with big luminous eyes holding a glowing magical lotus in an enchanted cartoon snow village, warm Pixar aesthetic, soft ambient occlusion, saturated vibrant tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-n53vW-Nugq4y7t4jzEBQlO_fux30QJx6eI7A0hzWE6ZCrxmWpDi7agu8yTlifQXmARRGw9YLMZrVfk34LGaweX58rNd35QVAZ4catkJqjE3BqTl6PPP1oAdCqceFoIQfXl7-_uuBTeFjZR00ZcAChCe506QU-JofhhC_8Wr2FiEW7PzNEvSdZFtd6gvUbHlfGSd9RlZC8S9QMAk5B3_jrNn8fn9tQ4zW7R0E5iRW"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col space-y-0.5">
+<span class="font-headline-sm text-[13px] leading-tight text-on-surface font-bold">3D Cartoon</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">Stylized Animation</span>
+</div>
+</div>
+<!-- 4. YouTube Shorts & Viral Reels -->
+<div class="category-card relative flex-shrink-0 w-36 h-48 rounded-lg overflow-hidden bg-surface-container-high shadow-lg flex flex-col justify-end p-space-sm transition-transform active:scale-95 group" role="button" tabindex="0">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Fast-paced dynamic vertical composition featuring glowing neon geometric story glyphs, mystical ancient runes dissolving into particles, vertical 9:16 high visual retention social media styling, radiant magenta and cyan backlights." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCe7BIHsv4h1ewLHjab0XrCMAZl3QysQ6USPW1dFKvotfbLujmRaK5gUydUTg_amnM5IexS42DZXwyHy2-caT7ygMc0EUhK_7Nsvh-QiTOQSnZ_wNfV-ppMSCwpdFP2_ZVU5kE22hhzV2H9vI7-gxEigpxzfNFy99BcPnQOjx5vXxhsnb_E-Z_mDHgKoWTi8gaKHYp4gPR90mvD_2q-PCaMhW5ewodl7CUF3Xv4YSgP"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col space-y-0.5">
+<div class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-tertiary-container/90 text-on-tertiary-container font-label-sm text-[9px] w-fit">
+<span>9:16 Ready</span>
+</div>
+<span class="font-headline-sm text-[13px] leading-tight text-on-surface font-bold">Shorts &amp; Reels</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">Hook &amp; Retention</span>
+</div>
+</div>
+<!-- 5. Meditation & Ambient Nature -->
+<div class="category-card relative flex-shrink-0 w-36 h-48 rounded-lg overflow-hidden bg-surface-container-high shadow-lg flex flex-col justify-end p-space-sm transition-transform active:scale-95 group" role="button" tabindex="0">
+<img class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Serene calm landscape of calm sacred emerald lake Gokyo Ri in Nepal reflecting celestial stars and ethereal aurora streaks, peaceful cinematic tranquility, slow floating water lilies with soft bio-luminescence." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ7FpdQVVCYKoJrAJBqSMGmPFLFyZkg5TwRlbU0yn2SFQtZX4rkKN6ladOY0R11oBTRb3tgOiXVl-WCeQhEopYyFvCLB3r7CSQ2fe9dI6cGap2aYLhPtvwZcVdA2HyasxM8drvVmT4H23q6z-nfRkj5xhqnydrpt77K7g29bgy1tGIzxM9-6EHZJAkEMaLL1yl7Rxdd766KdaT6C45Es3IeVjKUebNRMPuji6HwUzd"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest via-surface-container-lowest/60 to-transparent"></div>
+<div class="relative z-10 flex flex-col space-y-0.5">
+<span class="font-headline-sm text-[13px] leading-tight text-on-surface font-bold">Meditation &amp; Zen</span>
+<span class="font-body-sm text-[10px] text-on-surface-variant">Relaxing Ambience</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Multilingual & Script Engine Main Studio Deck -->
+<div class="flex flex-col bg-surface-container-low rounded-lg p-space-md space-y-space-md shadow-xl backdrop-blur-md">
+<!-- Multilingual Config Row -->
+<div class="flex flex-col space-y-space-xs">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">translate</span>
+<span class="font-headline-sm text-headline-sm text-on-surface">Language Matrix</span>
+</div>
+<div class="flex items-center gap-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant">Auto-Translate</label>
+<div class="relative inline-flex items-center cursor-pointer">
+<input checked="" class="sr-only peer" id="autoTranslateToggle" type="checkbox"/>
+<div class="w-9 h-5 bg-surface-container-highest peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-primary-container"></div>
+</div>
+</div>
+</div>
+<!-- Dual Dropdown Source & Target -->
+<div class="grid grid-cols-2 gap-space-xs pt-1">
+<div class="flex flex-col space-y-1">
+<span class="font-label-sm text-[10px] uppercase text-on-surface-variant">Script Source</span>
+<div class="relative">
+<select class="w-full h-11 bg-surface-container-high text-on-surface font-body-sm text-body-sm rounded-DEFAULT px-3 appearance-none focus:outline-none focus:bg-surface-bright pr-8 truncate">
+<option selected="">🇳🇵 Nepali (नेपाली)</option>
+<option>🇮🇳 Hindi (हिंदी)</option>
+<option>🇺🇸 English (US/UK)</option>
+<option>🇧🇩 Bengali (বাংলা)</option>
+<option>🇮🇳 Tamil (தமிழ்)</option>
+<option>🇵🇰 Urdu (اردو)</option>
+<option>🇦🇪 Arabic (العربية)</option>
+<option>🇫🇷 French (Français)</option>
+<option>🇩🇪 German (Deutsch)</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2.5 top-3 text-[18px] text-on-surface-variant">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col space-y-1">
+<span class="font-label-sm text-[10px] uppercase text-on-surface-variant">Target Voice Lang</span>
+<div class="relative">
+<select class="w-full h-11 bg-surface-container-high text-on-surface font-body-sm text-body-sm rounded-DEFAULT px-3 appearance-none focus:outline-none focus:bg-surface-bright pr-8 truncate">
+<option>🇳🇵 Nepali Audio</option>
+<option selected="">🇮🇳 Hindi Audio</option>
+<option>🇺🇸 English Narrator</option>
+<option>🇧🇩 Bengali Audio</option>
+<option>🇮🇳 Tamil Audio</option>
+<option>🇦🇪 Arabic Native</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2.5 top-3 text-[18px] text-on-surface-variant">expand_more</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Script Prompt Studio with Quick Sparkle Injections -->
+<div class="flex flex-col space-y-1.5">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface flex items-center gap-1 font-semibold" for="scriptPrompt">
+<span>Story Script / Screenplay</span>
+<span class="text-tertiary">*</span>
+</label>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="charCounter">284 / 2,000</span>
+</div>
+<div class="relative">
+<textarea class="w-full bg-surface-container-lowest text-on-surface rounded-DEFAULT p-3 font-body-md text-body-md placeholder:text-on-surface-variant/40 focus:outline-none focus:ring-1 focus:ring-primary shadow-inner resize-none transition-all" id="scriptPrompt" placeholder="Describe your narrative story, mythological folklore, or paste your complete screenplay..." rows="4">The Legend of Sagarmatha: In the frozen heights of the Himalayas, an elder Sherpa encounters a luminous ancient mountain guardian. The spirit reveals a forgotten celestial mantra that brings warmth to the frozen valleys.</textarea>
+<button class="absolute right-2 bottom-2 px-2.5 py-1 rounded bg-primary-container text-on-primary-container font-label-sm text-label-sm font-semibold flex items-center gap-1 shadow-sm active:scale-95 transition-all" id="magicExpandBtn" type="button">
+<span class="material-symbols-outlined text-[13px]">magic_button</span>
+<span>Enhance Lore</span>
+</button>
+</div>
+<!-- Quick Sample Lore Chips -->
+<div class="flex flex-col space-y-1 pt-1">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase">Director Inspiration Prompts:</span>
+<div class="flex flex-wrap gap-1.5">
+<button class="sample-prompt text-left px-2.5 py-1 rounded bg-surface-container-high hover:bg-surface-bright text-on-surface-variant hover:text-on-surface font-body-sm text-[11px] truncate max-w-full transition-colors" type="button">
+            🏔️ The Legend of Sagarmatha &amp; Himalayan Spirits
+          </button>
+<button class="sample-prompt text-left px-2.5 py-1 rounded bg-surface-container-high hover:bg-surface-bright text-on-surface-variant hover:text-on-surface font-body-sm text-[11px] truncate max-w-full transition-colors" type="button">
+            🔱 Lord Shiva &amp; the Descent of holy river Ganges
+          </button>
+<button class="sample-prompt text-left px-2.5 py-1 rounded bg-surface-container-high hover:bg-surface-bright text-on-surface-variant hover:text-on-surface font-body-sm text-[11px] truncate max-w-full transition-colors" type="button">
+            🪔 The Tale of Bhaktapur Peacock Window Artisan
+          </button>
+</div>
+</div>
+</div>
+<!-- AI Voiceover Deck -->
+<div class="flex flex-col bg-surface-container rounded-DEFAULT p-space-sm space-y-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-secondary text-[18px]">record_voice_over</span>
+<span class="font-headline-sm text-[14px] text-on-surface font-semibold">AI Voice Character</span>
+</div>
+<div class="flex items-center gap-1.5">
+<button class="flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm hover:text-primary transition-colors" id="previewVoiceBtn" type="button">
+<span class="material-symbols-outlined text-[14px]">play_circle</span>
+<span>Test Sound</span>
+</button>
+</div>
+</div>
+<!-- Voice Selector List -->
+<div class="grid grid-cols-1 gap-1.5">
+<label class="flex items-center justify-between p-2 rounded bg-surface-container-high cursor-pointer hover:bg-surface-bright transition-colors">
+<div class="flex items-center gap-2">
+<input checked="" class="text-primary focus:ring-0" name="voiceSelect" type="radio"/>
+<div class="flex flex-col">
+<span class="font-body-md text-body-sm font-medium text-on-surface">Aarav (Nepali &amp; Hindi Expressive)</span>
+<span class="font-label-sm text-[10px] text-secondary">Free Tier • Deep cinematic narrator</span>
+</div>
+</div>
+<span class="font-label-sm text-[10px] px-1.5 py-0.5 rounded bg-surface-container-lowest text-on-surface-variant">Default</span>
+</label>
+<label class="flex items-center justify-between p-2 rounded bg-surface-container-high/60 cursor-pointer hover:bg-surface-bright transition-colors">
+<div class="flex items-center gap-2">
+<input class="text-primary focus:ring-0" name="voiceSelect" type="radio"/>
+<div class="flex flex-col">
+<span class="font-body-md text-body-sm font-medium text-on-surface">Pooja (Nepali &amp; Hindi Melodic)</span>
+<span class="font-label-sm text-[10px] text-on-surface-variant">Free Tier • Storybook &amp; folklore voice</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">graphic_eq</span>
+</label>
+<label class="flex items-center justify-between p-2 rounded bg-surface-container-high/60 cursor-pointer hover:bg-surface-bright transition-colors">
+<div class="flex items-center gap-2">
+<input class="text-primary focus:ring-0" name="voiceSelect" type="radio"/>
+<div class="flex flex-col">
+<span class="font-body-md text-body-sm font-medium text-on-surface">David (Hollywood Deep Baritone)</span>
+<span class="font-label-sm text-[10px] text-primary">English (UK/US) • Epic documentary tone</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-[16px]">graphic_eq</span>
+</label>
+</div>
+<!-- Sliders: Speed, Pitch, Volume -->
+<div class="grid grid-cols-3 gap-2 pt-1">
+<div class="flex flex-col space-y-1">
+<div class="flex justify-between font-label-sm text-[10px] text-on-surface-variant">
+<span>Speed</span>
+<span class="text-on-surface font-semibold" id="speedVal">1.0x</span>
+</div>
+<input class="accent-primary w-full h-1 bg-surface-container-highest rounded-lg cursor-pointer" max="2.0" min="0.5" step="0.1" type="range" value="1.0"/>
+</div>
+<div class="flex flex-col space-y-1">
+<div class="flex justify-between font-label-sm text-[10px] text-on-surface-variant">
+<span>Pitch</span>
+<span class="text-on-surface font-semibold">Standard</span>
+</div>
+<input class="accent-primary w-full h-1 bg-surface-container-highest rounded-lg cursor-pointer" max="5" min="-5" step="1" type="range" value="0"/>
+</div>
+<div class="flex flex-col space-y-1">
+<div class="flex justify-between font-label-sm text-[10px] text-on-surface-variant">
+<span>Volume</span>
+<span class="text-on-surface font-semibold">100%</span>
+</div>
+<input class="accent-primary w-full h-1 bg-surface-container-highest rounded-lg cursor-pointer" max="100" min="0" step="5" type="range" value="100"/>
+</div>
+</div>
+<!-- Subtitles SRT toggle -->
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-on-surface-variant">subtitles</span>
+<span class="font-body-sm text-body-sm text-on-surface">Generate Burned-In &amp; .SRT Subtitles</span>
+</div>
+<input checked="" class="accent-primary w-4 h-4 rounded cursor-pointer" type="checkbox"/>
+</div>
+</div>
+<!-- Video Aspect Ratio & Format Selector -->
+<div class="flex flex-col space-y-1.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Aspect Ratio &amp; Canvas</span>
+<div class="grid grid-cols-3 gap-space-xs" id="aspectSelector">
+<button class="aspect-btn flex flex-col items-center justify-center p-2.5 rounded-DEFAULT bg-primary text-on-primary shadow-[0_0_12px_rgba(160,120,255,0.3)] transition-all" type="button">
+<div class="w-4 h-7 rounded-sm bg-on-primary/80 mb-1 flex items-center justify-center">
+<span class="text-[8px] font-mono font-bold text-primary">9</span>
+</div>
+<span class="font-label-sm text-label-sm font-semibold">9:16 Vertical</span>
+<span class="font-body-sm text-[10px] opacity-80">Reels / Shorts</span>
+</button>
+<button class="aspect-btn flex flex-col items-center justify-center p-2.5 rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<div class="w-7 h-4 rounded-sm bg-on-surface-variant/40 mb-1 flex items-center justify-center">
+<span class="text-[8px] font-mono font-bold text-surface-container">16</span>
+</div>
+<span class="font-label-sm text-label-sm font-semibold">16:9 Cinema</span>
+<span class="font-body-sm text-[10px] opacity-80">YouTube / TV</span>
+</button>
+<button class="aspect-btn flex flex-col items-center justify-center p-2.5 rounded-DEFAULT bg-surface-container-high text-on-surface-variant hover:text-on-surface transition-all" type="button">
+<div class="w-5 h-5 rounded-sm bg-on-surface-variant/40 mb-1 flex items-center justify-center">
+<span class="text-[8px] font-mono font-bold text-surface-container">1</span>
+</div>
+<span class="font-label-sm text-label-sm font-semibold">1:1 Square</span>
+<span class="font-body-sm text-[10px] opacity-80">Feed &amp; Posts</span>
+</button>
+</div>
+</div>
+<!-- Scene Splitter & Duration Slider Deck -->
+<div class="flex flex-col space-y-space-xs bg-surface-container-lowest/70 p-3 rounded-DEFAULT">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">view_timeline</span>
+<span class="font-body-sm text-body-sm font-medium text-on-surface">Target Duration</span>
+</div>
+<span class="font-label-md text-label-md text-secondary font-bold" id="durationBadge">00:45s (3 Auto Scenes)</span>
+</div>
+<input class="accent-secondary w-full h-1.5 bg-surface-container-highest rounded-lg cursor-pointer" id="timelineSlider" max="900" min="15" step="15" type="range" value="45"/>
+<div class="flex justify-between font-label-sm text-[10px] text-on-surface-variant">
+<span>15s (Micro)</span>
+<span>60s (Short)</span>
+<span>5m (Story)</span>
+<span>15m (Epic Longform)</span>
+</div>
+<div class="flex items-center gap-1.5 mt-1 pt-2 border-t border-white/5">
+<span class="material-symbols-outlined text-primary text-[15px]">splitscreen</span>
+<span class="font-body-sm text-[11px] text-on-surface-variant">AI Director will automatically generate camera cuts &amp; keyframe prompts every ~15 seconds.</span>
+</div>
+</div>
+</div>
+<!-- Transparent Free-First Credit Cost Banner -->
+<div class="flex flex-col p-space-sm rounded-DEFAULT bg-surface-container-high/70 space-y-1 shadow-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary shadow-[0_0_10px_rgba(245,158,11,0.9)] animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-surface font-semibold">Render Compute: 10 Credits</span>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-mono">Free Remainder: 40 Cr</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-[11px]">
+<span class="material-symbols-outlined text-[14px] text-secondary">savings</span>
+<span>RM0 Budget Mode: Local Browser TTS &amp; WebGL Free Renderer active.</span>
+</div>
+<span class="px-1.5 py-0.5 rounded bg-secondary/15 text-secondary font-label-sm text-[9px] uppercase tracking-wider font-semibold">Free Tier</span>
+</div>
+</div>
+<!-- Large Primary Cinematic CTA Button -->
+<div class="flex flex-col space-y-space-xs pt-1">
+<button class="relative group w-full h-[54px] rounded-full bg-gradient-to-r from-primary-container via-inverse-primary to-tertiary-container p-[1px] shadow-[0_0_28px_rgba(139,92,246,0.35)] active:scale-[0.98] transition-all" id="generateVideoBtn" type="button">
+<div class="w-full h-full rounded-full bg-gradient-to-r from-primary-container/90 to-tertiary-container/90 flex items-center justify-center gap-2 text-white font-headline-sm text-headline-sm font-bold tracking-tight">
+<span class="material-symbols-outlined text-[20px] text-secondary animate-bounce">movie_filter</span>
+<span>Generate Video Story (10 Cr)</span>
+<span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</button>
+<div class="flex items-center justify-center gap-1.5 text-center text-on-surface-variant py-0.5">
+<span class="material-symbols-outlined text-[14px] text-secondary">verified_user</span>
+<span class="font-body-sm text-[11px]">No card required. Free tier active. Failed generations are automatically refunded instantly.</span>
+</div>
+</div>
+<!-- Storyboard Scene Preview Drawer (Living Reel Mockup) -->
+<div class="flex flex-col bg-surface-container-lowest rounded-lg p-space-md space-y-space-sm shadow-2xl">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-primary text-[18px]">movie</span>
+<span class="font-headline-sm text-[14px] text-on-surface font-semibold">Scene Architecture</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">Ready to Render</span>
+</div>
+<div class="flex gap-space-xs overflow-x-auto pb-1 no-scrollbar">
+<!-- Scene 1 Mini Card -->
+<div class="flex-shrink-0 w-28 bg-surface-container rounded-DEFAULT p-1.5 space-y-1">
+<div class="relative w-full h-16 rounded overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Visual storyboard frame scene 1 of Himalayan monk meditating on icy rock plateau at twilight with violet fog, wide camera establish shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaHDmxX26Jc27bR-E4odxx-MN2pW-ehif3c_REz7SxYoLqkNlJaZ6e2cDWKqecsXp4gD-nBbeNOJEYEEtTBXot1C4QZygEXJ9OliBpXrem8hQnbGgSDLNb0vjKBijI41nVdjOXRU2kGHSm_S3bQfGqrelAphZEzqnahPJeY0RBXunJgKl7B_n2ePHFPD1Hvi2ebMvesGbsVfgIv7_F4iJvyyT6DPLN7MqqDLQzTHgJ"/>
+<span class="absolute bottom-1 right-1 px-1 rounded bg-black/70 text-white font-label-sm text-[8px] font-mono">00:00-00:15</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[11px] text-on-surface font-bold truncate">Scene 1: Call</span>
+<span class="font-body-sm text-[9px] text-on-surface-variant truncate">Himalayan Ridge</span>
+</div>
+</div>
+<!-- Scene 2 Mini Card -->
+<div class="flex-shrink-0 w-28 bg-surface-container rounded-DEFAULT p-1.5 space-y-1">
+<div class="relative w-full h-16 rounded overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Visual storyboard frame scene 2 of a glowing snow guardian beast manifesting from mountain storm, close up portrait shot with warm amber aura." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAK719l2etjD9hK7dpYVHFZvqvw8F-nQWbsUmXjnYiEoayR3p7lpFA-Siwvyy0w37RETsZhP1bFRLlYku_eRfthaDntOQh6YJlaqym5fGw8M3WuDDFNdIHTRSaf4-wlEKiKxMHLP7XKB602n173YWOwdAX5Ucvn3LzD-iOTPmSdhCDLbrLNK7VrfQDM50XGberDJOMt_eYsaY44yh12fXp9lni0HX67wwlLz24rc5RP"/>
+<span class="absolute bottom-1 right-1 px-1 rounded bg-black/70 text-white font-label-sm text-[8px] font-mono">00:15-00:30</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[11px] text-on-surface font-bold truncate">Scene 2: Encounter</span>
+<span class="font-body-sm text-[9px] text-on-surface-variant truncate">Spirit Manifestation</span>
+</div>
+</div>
+<!-- Scene 3 Mini Card -->
+<div class="flex-shrink-0 w-28 bg-surface-container rounded-DEFAULT p-1.5 space-y-1">
+<div class="relative w-full h-16 rounded overflow-hidden bg-surface-container-high">
+<img class="w-full h-full object-cover" data-alt="Visual storyboard frame scene 3 showing a warm celestial sunrise casting gold over green valley below, epic aerial crane pull back shot." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC0wNmKfKHF8sfrhZtMAWsLeYaNSR4zq_JDOB03OwYMunxeRExmFeZSGG2z5yYqYCDbV4M6r7JbEX94R4em4TZ9zDE_YOytxS-fPC-7WM7qTCqc607AmimtUgxWEoB7snWGHmDoThFc1tC7jyVD2SdaMxBVkgGMESqbtoMkH8AJvFLzvr3Y0-LsiqURfeVKJkSRZ6267ho00fZEJspjfy96ghs72QMqmPaDo4qrbGVP"/>
+<span class="absolute bottom-1 right-1 px-1 rounded bg-black/70 text-white font-label-sm text-[8px] font-mono">00:30-00:45</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[11px] text-on-surface font-bold truncate">Scene 3: Rebirth</span>
+<span class="font-body-sm text-[9px] text-on-surface-variant truncate">Sunrise Resolution</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Client Studio Behavior -->
+<script>
+  (function() {
+    // Mode tabs switching
+    const modeTabs = document.querySelectorAll('.mode-tab');
+    modeTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        modeTabs.forEach(t => {
+          t.classList.remove('bg-primary', 'text-on-primary', 'shadow-[0_0_18px_rgba(160,120,255,0.4)]');
+          t.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+        });
+        tab.classList.add('bg-primary', 'text-on-primary', 'shadow-[0_0_18px_rgba(160,120,255,0.4)]');
+        tab.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+      });
+    });
+
+    // Aspect Ratio switching
+    const aspectBtns = document.querySelectorAll('.aspect-btn');
+    aspectBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        aspectBtns.forEach(b => {
+          b.classList.remove('bg-primary', 'text-on-primary', 'shadow-[0_0_12px_rgba(160,120,255,0.3)]');
+          b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+        });
+        btn.classList.add('bg-primary', 'text-on-primary', 'shadow-[0_0_12px_rgba(160,120,255,0.3)]');
+        btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+      });
+    });
+
+    // Prompt sample chips injection
+    const promptArea = document.getElementById('scriptPrompt');
+    const charCounter = document.getElementById('charCounter');
+    const sampleChips = document.querySelectorAll('.sample-prompt');
+
+    sampleChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        const text = chip.innerText.replace(/^[^\s]+\s/, ''); // strip emoji
+        promptArea.value = text + ": In an era before modern cartography, legendary tales echo across ancient mountain shrines with celestial blessings and heroic journeys.";
+        charCounter.innerText = promptArea.value.length + " / 2,000";
+      });
+    });
+
+    promptArea.addEventListener('input', () => {
+      charCounter.innerText = promptArea.value.length + " / 2,000";
+    });
+
+    // Duration timeline slider sync
+    const slider = document.getElementById('timelineSlider');
+    const badge = document.getElementById('durationBadge');
+    if (slider && badge) {
+      slider.addEventListener('input', (e) => {
+        const val = parseInt(e.target.value);
+        let mins = Math.floor(val / 60);
+        let secs = val % 60;
+        let timeStr = (mins < 10 ? '0' + mins : mins) + ':' + (secs < 10 ? '0' + secs : secs) + 's';
+        let sceneCount = Math.max(1, Math.round(val / 15));
+        badge.innerText = timeStr + ' (' + sceneCount + ' Auto Scenes)';
+      });
+    }
+
+    // Enhance Lore button interaction
+    const magicBtn = document.getElementById('magicExpandBtn');
+    if (magicBtn) {
+      magicBtn.addEventListener('click', () => {
+        const original = promptArea.value;
+        promptArea.value = original + " [Director note: Infuse slow motion 60fps Himalayan snowfall, mystical amber particle embers, and deep orchestral sarangi strings for emotional elevation.]";
+        charCounter.innerText = promptArea.value.length + " / 2,000";
+      });
+    }
+
+    // Voice sample test feedback
+    const previewVoiceBtn = document.getElementById('previewVoiceBtn');
+    if (previewVoiceBtn) {
+      previewVoiceBtn.addEventListener('click', () => {
+        const icon = previewVoiceBtn.querySelector('.material-symbols-outlined');
+        if (icon) {
+          icon.innerText = 'volume_up';
+          setTimeout(() => {
+            icon.innerText = 'play_circle';
+          }, 1500);
+        }
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-surface-container-lowest/90 backdrop-blur-xl shadow-[0_-4px_24px_rgba(0,0,0,0.8)]" data-active-classes="text-primary [filter:drop-shadow(0_0_8px_rgba(208,188,255,0.6))]"><div class="flex justify-around items-center h-16 px-space-xs"><a aria-current="page" class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 transition-all duration-200 text-primary [filter:drop-shadow(0_0_8px_rgba(208,188,255,0.6))]" data-path="studio" href="#"><span class="material-symbols-outlined text-[22px]">movie_creation</span><span class="font-label-sm text-[10px] tracking-tight">Studio</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="editor" href="#"><span class="material-symbols-outlined text-[22px]">view_timeline</span><span class="font-label-sm text-[10px] tracking-tight">Editor</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="projects" href="#"><span class="material-symbols-outlined text-[22px]">video_library</span><span class="font-label-sm text-[10px] tracking-tight">Projects</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="pricing" href="#"><span class="material-symbols-outlined text-[22px]">diamond</span><span class="font-label-sm text-[10px] tracking-tight">Pricing</span></a><a class="flex flex-col items-center justify-center gap-0.5 min-w-[56px] h-12 text-on-surface-variant hover:text-on-surface transition-all duration-200" data-path="admin" href="#"><span class="material-symbols-outlined text-[22px]">terminal</span><span class="font-label-sm text-[10px] tracking-tight">Admin</span></a></div></nav></body></html>
