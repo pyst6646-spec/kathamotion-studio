@@ -1,2 +1,2 @@
-# kathamotion-studio
+# kathamotion
 AI Video Creation Studio
